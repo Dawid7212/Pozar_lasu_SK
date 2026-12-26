@@ -1,15 +1,14 @@
 import random
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
-import time
 
 spalone = 0
 drzewo = 1
 plonace = 2
 woda = 3 # dodatkowy
 kolory = ["black", "green", "orange", "lightblue"]
-N = 20
-P = 0.5
+N = 30
+P = 0.6
 las = []
 
 def generujLas():
@@ -17,9 +16,9 @@ def generujLas():
         wiersz = []
         for j in range(N):
             x = random.random()
-            if x < 0.6:  #60% to drzwa
+            if x < 0.7:  #70% to drzwa
                 wiersz.append(drzewo)
-            elif x < 0.85:  #25% to spalone a reszta woda
+            elif x < 0.90:  #20% to spalone a reszta woda
                 wiersz.append(spalone)
             else:
                 wiersz.append(woda)
@@ -50,7 +49,7 @@ def wyswietlLas (las, iteracja):
     plt.title(f"Iteracja nr: {iteracja}")
     plt.legend(handles=legenda,loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=4)
     plt.tight_layout()
-    plt.show()
+    plt.pause(0.4)
 
 def czyDrzewoObokPlonie_neumann (las, i, j):
     mozliwePozyI = [-1, 0, 1]
@@ -69,7 +68,7 @@ def czyDrzewoObokPlonie_neumann (las, i, j):
                 continue
             pozSasiadI = i + ii
             pozSasiadJ = j + jj
-            if pozSasiadI > 0 and pozSasiadI < len(las) and pozSasiadJ > 0 and pozSasiadJ > len(las[0]):
+            if pozSasiadI >= 0 and pozSasiadI < len(las) and pozSasiadJ >= 0 and pozSasiadJ < len(las[0]):
                 if(las[pozSasiadI][pozSasiadJ] == plonace):
                     return True
     return False
@@ -83,7 +82,7 @@ def czyDrzewoObokPlonie_moore (las, i, j):
                 continue
             pozSasiadI = i + ii
             pozSasiadJ = j + jj
-            if pozSasiadI > 0 and pozSasiadI < len(las) and pozSasiadJ > 0 and pozSasiadJ > len(las[0]):
+            if pozSasiadI >= 0 and pozSasiadI < len(las) and pozSasiadJ >= 0 and pozSasiadJ < len(las[0]):
                 if(las[pozSasiadI][pozSasiadJ] == plonace):
                     return True
 
@@ -107,7 +106,6 @@ while czyKontynuowac:
     las = nowyLas
     liczbaIteracji += 1
     wyswietlLas(las, liczbaIteracji)
-    time.sleep(0.4)
 
     for i in las:
         if plonace in i:
