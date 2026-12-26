@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="8b48c9f3-a14d-46f4-8c48-b10d47b7d614" name="Changes" comment="Tworzenie siatki + wizualizacja">
+    <list default="true" id="8b48c9f3-a14d-46f4-8c48-b10d47b7d614" name="Changes" comment="losowanie płonących + tworzenie nowego lasu">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -62,7 +61,7 @@
       <option name="presentableId" value="Default" />
       <updated>1797757932993</updated>
       <workItem from="1797757934027" duration="1684000" />
-      <workItem from="1797961886512" duration="6433000" />
+      <workItem from="1797961886512" duration="6991000" />
     </task>
     <task id="LOCAL-00001" summary="Założenie repo">
       <option name="closed" value="true" />
@@ -80,7 +79,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797964637938</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="losowanie płonących + tworzenie nowego lasu">
+      <option name="closed" value="true" />
+      <created>1798060782579</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798060782579</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -89,7 +96,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Założenie repo" />
     <MESSAGE value="Tworzenie siatki + wizualizacja" />
-    <option name="LAST_COMMIT_MESSAGE" value="Tworzenie siatki + wizualizacja" />
+    <MESSAGE value="losowanie płonących + tworzenie nowego lasu" />
+    <option name="LAST_COMMIT_MESSAGE" value="losowanie płonących + tworzenie nowego lasu" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Pozar_lasu_SK$main.coverage" NAME="main Coverage Results" MODIFIED="1798044901867" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
